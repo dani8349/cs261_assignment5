@@ -2,7 +2,7 @@
 # OSU Email: wilsond5@oregonstate.edu
 # Course: CS261 - Data Structures
 # Assignment: 5
-# Due Date: 3/2/2026
+# Due Date: 3.2.2026
 # Description: Implementation of a MinHeap class using a DynamicArray. Includes o(N) heap construction and Heapsort.
 
 
